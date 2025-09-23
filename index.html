@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="tesla css.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Car</title>
+</head>
+<body>
+    <div class="header" id="header">
+        <nav>
+            <img src="logo.png" class="logos">
+            <ul>
+                <li><a href="#" id="Models">Model</a></li>
+                <li><a href="#" id="Cybertruck">Cybertruck</a></li>
+                <li><a href="#" id="optimus">optimus</a></li>
+            </ul>
+            <a href="#" class="btn">Shop</a>
+        </nav> 
+        <div class="texte">
+            <div>
+                <h2>The futur is now | The high Technologic</h2>
+                <p>Be Ready for the new generation with the inspired design</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var header = document.getElementById("header")
+        var Model = document.getElementById("Models")
+        var Cybertruck = document.getElementById("Cybertruck")
+        var optimus = document.getElementById("optimus")
+
+        Models.onclick = function(){
+            header.style.backgroundImage = "url(image1.jpg)"
+        }
+        Cybertruck.onclick = function(){
+            header.style.backgroundImage = "url(image2.jpg)"
+        }
+        optimus.onclick = function(){
+            header.style.backgroundImage = "url(image3.jpg)"
+        }
+    </script>
+</body>
+</html>
